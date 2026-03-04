@@ -1,0 +1,23 @@
+@import "tailwindcss";
+@import "./variables.css";
+
+/* ✅ 這段會決定 bg-primary/bg-danger 等 utility 存在，且值跟著 :root 走 */
+@theme inline {
+  --color-primary: var(--app-primary);
+  --color-secondary: var(--app-secondary);
+  --color-success: var(--app-success);
+  --color-danger: var(--app-danger);
+
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+
+  --spacing-1: 2px;
+  --spacing-2: 6px;
+  --spacing-3: 10px;
+  --spacing-4: 16px;
+  --spacing-xs: 20px;
+  --spacing-sm: 8px;
+  --spacing-md: 12px;
+  --spacing-lg: 20px;
+}
